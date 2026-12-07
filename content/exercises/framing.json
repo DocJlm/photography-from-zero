@@ -58,5 +58,43 @@
       "subject-third",
       "horizon-third"
     ]
+  },
+  {
+    "id": "framing-4",
+    "title": "对称构图：地平线居中",
+    "image": "framing-4.jpg",
+    "alt": "日落时分山峰倒映在平静的湖面上，山和倒影上下几乎完全对称",
+    "goal": "把地平线放到画面正中间，让山峰和它的倒影上下对称。取景框可以裁掉左右两侧多余的部分。",
+    "subject": {
+      "x": 0.1,
+      "y": 0.3,
+      "w": 0.72,
+      "h": 0.45
+    },
+    "horizon": 0.5,
+    "thirdsAxis": "x",
+    "checks": [
+      "subject-in-frame",
+      "horizon-center"
+    ]
+  },
+  {
+    "id": "framing-5",
+    "title": "竖向主体：灯室放在上三分线",
+    "image": "framing-5.jpg",
+    "alt": "蓝调时刻的灯塔，顶部灯室亮着暖光，背景是深蓝的天空和海面",
+    "goal": "把灯塔顶部的灯室放在上三分线附近，画面下半部分留给塔身和海面。灯室要完整地留在取景框里。",
+    "subject": {
+      "x": 0.335,
+      "y": 0.13,
+      "w": 0.135,
+      "h": 0.34
+    },
+    "horizon": 0.65,
+    "thirdsAxis": "y",
+    "checks": [
+      "subject-in-frame",
+      "subject-third"
+    ]
   }
 ]

@@ -41,17 +41,61 @@
       <p class="eyebrow">阶段 7 · 后期 · 第 3 课</p>
       <h1>色调曲线与对比度</h1>
       <p class="lead">一条曲线调出层次</p>
-      <p class="lesson-meta"><span class="badge" data-lesson-state>未学完</span><span>约 8 分钟</span></p>
+      <p class="lesson-meta"><span class="badge" data-lesson-state>未学完</span><span>约 9 分钟</span></p>
     </header>
-    <figure class="lesson-figure"><img src="../../assets/img/placeholder.svg" alt="色调曲线与对比度" width="1200" height="750" loading="lazy" decoding="async"></figure>
-    <div class="lesson-body"><h2 class="sr-only">正文</h2><p class="placeholder-note">这一课的内容正在编写中。</p></div>
+    <figure class="lesson-figure"><img src="../../assets/img/placeholder.svg" alt="明暗对比强烈的山脊剪影，天空云层层次分明" width="1200" height="750" loading="lazy" decoding="async"></figure>
+    <div class="lesson-body"><h2 class="sr-only">正文</h2><p>对比度说的是明暗之间的差距。对比度低，画面发灰、发闷；对比度高，画面硬朗、有冲击力。但直接把「对比度」滑块拉到两端，往往会得到难看的死黑和死白，而不是通透。</p>
+<p>色调曲线（Curves）是更精细的工具：它让你分别控制暗部、中间调和高光三段的关系。</p>
+<h3>曲线是什么</h3>
+<p>把画面每个像素的原始亮度放在横轴上，调整后的亮度放在纵轴上，每一个像素都在图上找到自己的位置，串起来就是一条曲线。</p>
+<p>最基础的一条是对角线：斜率 1，表示原样不动，你把参数调回去它就回到起点。曲线往上弯，输出比输入亮，这一区间的像素被提亮；往下弯则被压暗。</p>
+<figure class="diagram"><svg viewBox="0 0 620 340" role="img" aria-label="色调曲线示意图：左上方是 S 形曲线，暗部被压暗、中间调保持、高光被提亮；右下方是直线，表示原样不动；中间是提亮暗部的曲线，暗部被抬起">
+  <g font-family="sans-serif" font-size="13" fill="currentColor">
+    <g fill="none" stroke="currentColor" stroke-width="1.4">
+      <path d="M70 40 L70 270 L560 270"/>
+      <path d="M70 270 L560 40" stroke-dasharray="6 5" stroke-width="1.2" opacity="0.6"/>
+      <path d="M70 40 L70 270 L560 270" stroke-width="1.6"/>
+    </g>
+    <g fill="none" stroke="#b45309" stroke-width="3">
+      <path d="M70 270 C 150 268 200 250 260 205 C 320 160 380 110 440 80 C 490 56 530 45 560 40"/>
+    </g>
+    <g fill="none" stroke="currentColor" stroke-width="2" stroke-dasharray="4 4">
+      <path d="M70 270 C 130 250 200 200 300 155 C 400 110 490 70 560 40"/>
+    </g>
+    <g font-size="12" opacity="0.85">
+      <text x="300" y="292">输入亮度（暗 → 亮）</text>
+      <text x="30" y="160" transform="rotate(-90 30 160)">输出亮度</text>
+    </g>
+    <g font-size="13">
+      <text x="430" y="66" fill="#b45309">S 形：加对比</text>
+      <text x="150" y="236">抬暗部</text>
+      <text x="500" y="120" opacity="0.8">虚线为原样不动</text>
+    </g>
+    <g font-size="12" opacity="0.85">
+      <text x="60" y="282">暗</text>
+      <text x="540" y="282">亮</text>
+    </g>
+  </g>
+</svg></figure>
+<h3>三种最常用的调法</h3>
+<p>第一种是 S 形曲线，用来加对比。操作是在曲线中间偏暗处往下轻压一点、在偏亮处往上轻抬一点。往下压暗部会让阴影更实，往上抬高光会让亮处更亮，中间调保持不变，结果就是通透而不生硬。关键是轻，两下就够了，压狠了暗部会并成一团黑。</p>
+<p>第二种是抬暗部。把曲线左端往上提，暗部细节就回来了，常见于欠曝或逆光的照片。它常常比加对比更管用，因为它解决了实际问题：暗部一片死黑看不清。</p>
+<p>第三种是压高光。右端往下压，高光收住，天空不至于一片白。</p>
+<h3>什么时候不该动曲线</h3>
+<p>如果直方图两端都还有余地，画面本来就是均匀曝光的，那就别为了「有层次」去拉曲线。你可能只是把一张平实的照片修得更平实。</p>
+<p>另外，夜景、强逆光的剪影、高调风格的照片，本来就追求极端的黑白，这时候加对比只会毁掉它。</p>
+<h3>用曲线还是用滑块</h3>
+<p>大多数软件既有对比度滑块，也有曲线面板。建议的分工是：先用滑块做一次整体判断，用眼睛确认方向对不对；然后进曲线面板做精细调整。曲线的好处是可以分开处理暗、中、高三段，滑块做不到。</p>
+<p>RGB 曲线还能分通道调整：单独提蓝通道会让天空更蓝，单独压红通道会让肤色更白净。但很容易过头，一旦某个通道明显压过另外两个，画面就会偏色，颜色问题还是交给 <a href="../../lessons/post/color-white-balance.html">白平衡与色彩校正</a> 更合适。</p>
+<blockquote><p>曲线调的是明暗关系，颜色问题请交给白平衡，两者别混在一起。</p></blockquote></div>
     <section class="keypoints" aria-labelledby="kp-title">
       <h2 id="kp-title">要点小结</h2>
-      <p class="placeholder-note">待补充</p>
+      <ul><li>对比度是明暗差距，拉两端容易得到死黑死白，而不是通透。</li><li>曲线横轴是输入亮度、纵轴是输出亮度，对角线代表原样不动。</li><li>S 形曲线加对比、抬左端提暗部、压右端收高光，是三种最常用的调法。</li><li>曲线只管明暗不管颜色，分通道调色容易偏色。</li><li>直方图两端都有余地时，不要为了层次硬拉曲线。</li></ul>
     </section>
     <section class="exercise" aria-labelledby="ex-title">
       <h2 id="ex-title">练习</h2>
-      <p class="placeholder-note">待补充</p>
+      <p>从你拍的照片里选一张灰蒙蒙、层次不清的。先只拉一次对比度滑块，看画面朝哪个方向变；然后把滑块归零，改用曲线面板做同样的事：对角线左端往上抬一点，中段保持，右端往下压一点。两种做法各导出一张对比。</p>
+<ul><li>滑块和曲线做出来的效果一样吗？哪里不一样？</li><li>抬暗部之后，阴影里的细节是不是真的能看清了？</li><li>有没有哪一步调过头，让你立刻想退回？</li></ul>
       <label class="check"><input type="checkbox" data-homework="tone-curve"><span>我完成了这个练习</span></label>
     </section>
     <section class="quiz" aria-labelledby="qz-title">
@@ -68,7 +112,7 @@
     </details>
   </article>
 </div>
-<script type="application/json" id="quiz-data">[]</script>
+<script type="application/json" id="quiz-data">[{"q":"在色调曲线里，把曲线左端（暗部）往上提，照片会发生什么变化？","options":["暗部变亮，阴影细节更清楚","高光被压暗，天空变灰","画面整体偏色，变成冷调","锐度提高，边缘变清楚"],"answer":0,"explain":"横轴是原始亮度、纵轴是输出亮度，暗部像素被映射到更高的输出亮度，所以暗部提亮、细节被拉回。"},{"q":"想给一张平淡的照片加对比但又不想死黑死白，更合适的做法是？","options":["把对比度滑块直接拉到最大","在曲线上做一个轻的 S 形，暗部轻压、高光轻抬","把饱和度调到最高","先锐化再拉对比"],"answer":1,"explain":"S 形曲线让暗部稍暗、亮部稍亮，中间调保持，视觉上通透；拉到最大只会把暗部和亮部一起推到死黑死白。"},{"q":"下面哪种情况下最不该去动色调曲线？","options":["直方图两端都有余地、画面曝光均匀的照片","欠曝一档、暗部糊成一片的照片","逆光剪影、追求极端黑白对比的照片","高光溢出、天空一片白的照片"],"answer":0,"explain":"曲线是用来解决具体问题的，曝光本来均匀的照片再拉曲线只会把平实修成平实；而后面三种都有明确的缺陷需要修。"},{"q":"关于用 RGB 曲线分别调整红绿蓝通道，下面说法正确的是？","options":["每个通道互相独立，不会互相影响","可以精确修好偏色问题","改完通道必须再打开白平衡工具","很容易过头，一旦某通道压过另外两个画面就会偏色"],"answer":3,"explain":"RGB 曲线是全局性的色彩工具，通道之间并不独立，稍不平衡画面就偏色；偏色问题交给白平衡更合适。"}]</script>
 </main>
 <footer class="site-footer">
   <div class="wrap footer-inner">

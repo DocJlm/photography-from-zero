@@ -20,6 +20,15 @@ function walk(dir, out) {
   return out;
 }
 
+// 作者字段清洗：来源页面常把同一段文字重复两遍，或只写「Unknown author」
+export function cleanAuthor(s) {
+  s = String(s == null ? '' : s).replace(/\s+/g, ' ').trim();
+  const h = s.length / 2;
+  if (s.length >= 8 && s.length % 2 === 0 && s.slice(0, h) === s.slice(h)) s = s.slice(0, h).trim();
+  if (/^unknown( author)?$/i.test(s)) s = '佚名';
+  return s;
+}
+
 function mdCell(s) {
   return String(s == null ? '' : s).replace(/\|/g, '\\|').replace(/\r?\n/g, ' ').trim();
 }
@@ -70,7 +79,7 @@ export function generateCredits() {
   });
   for (const c of sorted) {
     const where = c.lesson ? (lessonInfo[c.lesson] ? lessonInfo[c.lesson].stage + ' / ' + lessonInfo[c.lesson].lesson : c.lesson) : (USE_LABEL[c.use] || c.use || '');
-    const row = '| ' + [mdCell(where), '`src/assets/img/' + mdCell(c.file) + '`', mdCell(c.title || '（无标题）'), mdCell(c.author || '佚名'), c.source ? '[' + mdCell(c.provider || '来源页面') + '](' + c.source + ')' : '', c.licenseUrl ? '[' + mdCell(c.license) + '](' + c.licenseUrl + ')' : mdCell(c.license), mdCell(c.retrieved || '')].join(' | ') + ' |';
+    const row = '| ' + [mdCell(where), '`src/assets/img/' + mdCell(c.file) + '`', mdCell(c.title || '（无标题）'), mdCell(cleanAuthor(c.author) || '佚名'), c.source ? '[' + mdCell(c.provider || '来源页面') + '](' + c.source + ')' : '', c.licenseUrl ? '[' + mdCell(c.license) + '](' + c.licenseUrl + ')' : mdCell(c.license), mdCell(c.retrieved || '')].join(' | ') + ' |';
     if (c.lesson) lessonRows.push(row); else useRows.push(row);
   }
 
@@ -105,7 +114,9 @@ const USE_LABEL = {
   hero: '首页主图',
   'framing-1': '取景构图练习 第 1 题',
   'framing-2': '取景构图练习 第 2 题',
-  'framing-3': '取景构图练习 第 3 题'
+  'framing-3': '取景构图练习 第 3 题',
+  'framing-4': '取景构图练习 第 4 题',
+  'framing-5': '取景构图练习 第 5 题'
 };
 
 const isMain = process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url);

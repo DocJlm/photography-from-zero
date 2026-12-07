@@ -8,6 +8,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { execFileSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
+import { cleanAuthor } from './credits.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const CACHE = path.join(ROOT, '.cache', 'candidates');
@@ -72,7 +73,7 @@ async function commonsQuery(q, limit) {
     if (!ii.width || ii.width < 1200 || !ii.height || ii.height < 700) continue;
     out.push({
       provider: 'Wikimedia Commons', id: p.title, title: p.title.replace(/^File:/, '').replace(/\.[a-z]+$/i, ''),
-      author: stripHtml(em.Artist && em.Artist.value) || stripHtml(em.Credit && em.Credit.value) || '佚名',
+      author: cleanAuthor(stripHtml(em.Artist && em.Artist.value) || stripHtml(em.Credit && em.Credit.value) || '佚名'),
       source: ii.descriptionurl, license: lic, licenseUrl: stripHtml(em.LicenseUrl && em.LicenseUrl.value) || '',
       width: ii.width, height: ii.height, thumb: ii.thumburl, full: ''
     });
@@ -116,7 +117,7 @@ async function openverseQuery(q, limit) {
     if (!r.width || r.width < 1000 || !r.height || r.height < 600) continue;
     out.push({
       provider: 'Openverse / ' + (r.source || ''), id: r.id, title: r.title || '未命名',
-      author: r.creator || '佚名', source: r.foreign_landing_url || r.url,
+      author: cleanAuthor(r.creator || '佚名'), source: r.foreign_landing_url || r.url,
       license: licenseLabel(r.license, r.license_version), licenseUrl: r.license_url || '',
       width: r.width, height: r.height, thumb: r.thumbnail || r.url, full: r.url
     });

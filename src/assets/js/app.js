@@ -135,12 +135,20 @@
     renderProgressBars();
 
     var hwEl = $('[data-homework-list]');
-    hwEl.innerHTML = '<ul class="homework-list">' + SITE.lessons.map(function (l) {
-      var on = PL.isHomeworkDone(l.id);
-      return '<li class="' + (on ? 'is-done' : '') + '"><input type="checkbox" id="hw-' + l.id + '" data-hw-toggle="' + l.id + '"' + (on ? ' checked' : '') + '>' +
-        '<div><div class="hw-title"><label for="hw-' + l.id + '"><a href="' + l.url + '">' + esc(l.stageTitle) + ' · ' + esc(l.title) + '</a></label></div>' +
-        (l.exercise ? '<div class="hw-text">' + esc(l.exercise) + '</div>' : '') + '</div></li>';
-    }).join('') + '</ul>';
+    var byStage = {};
+    SITE.lessons.forEach(function (l) { (byStage[l.stage] = byStage[l.stage] || []).push(l); });
+    hwEl.innerHTML = SITE.stages.map(function (s, i) {
+      var list = byStage[s.id] || [];
+      var done = list.filter(function (l) { return PL.isHomeworkDone(l.id); }).length;
+      var open = done > 0 || i === 0;
+      return '<details class="hw-stage"' + (open ? ' open' : '') + '><summary><span>' + esc(s.title) + '</span><span class="hw-count">已完成 ' + done + ' / ' + list.length + '</span></summary>' +
+        '<ul class="homework-list">' + list.map(function (l) {
+          var on = PL.isHomeworkDone(l.id);
+          return '<li class="' + (on ? 'is-done' : '') + '"><input type="checkbox" id="hw-' + l.id + '" data-hw-toggle="' + l.id + '"' + (on ? ' checked' : '') + '>' +
+            '<div><div class="hw-title"><label for="hw-' + l.id + '"><a href="' + l.url + '">' + esc(l.title) + '</a></label></div>' +
+            (l.exercise ? '<div class="hw-text">' + esc(l.exercise) + '</div>' : '') + '</div></li>';
+        }).join('') + '</ul></details>';
+    }).join('');
 
     var qEl = $('[data-quiz-list]');
     var rows = SITE.lessons.filter(function (l) { return qz[l.id]; });

@@ -39,6 +39,32 @@
     "retrieved": "2026-12-07"
   },
   {
+    "use": "framing-4",
+    "file": "exercises/framing-4.jpg",
+    "title": "Beautiful mountain reflection (Unsplash)",
+    "author": "Johannes Plenio jplenio",
+    "source": "https://commons.wikimedia.org/wiki/File:Beautiful_mountain_reflection_(Unsplash).jpg",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "provider": "Wikimedia Commons",
+    "width": 1200,
+    "height": 675,
+    "retrieved": "2026-12-07"
+  },
+  {
+    "use": "framing-5",
+    "file": "exercises/framing-5.jpg",
+    "title": "Night before the arrival (Unsplash)",
+    "author": "Dmitry Pavlov mitr",
+    "source": "https://commons.wikimedia.org/wiki/File:Night_before_the_arrival_(Unsplash).jpg",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "provider": "Wikimedia Commons",
+    "width": 1200,
+    "height": 674,
+    "retrieved": "2026-12-07"
+  },
+  {
     "use": "hero",
     "file": "hero.jpg",
     "title": "Photographer Taking Photo on City Street",

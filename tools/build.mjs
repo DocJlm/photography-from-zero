@@ -3,7 +3,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { parseFrontMatter, md, esc, stripMd } from './lib/md.mjs';
-import { generateCredits } from './credits.mjs';
+import { generateCredits, cleanAuthor } from './credits.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const SRC = path.join(ROOT, 'src');
@@ -179,7 +179,7 @@ function creditCaption(c) {
   let s = '照片：';
   if (c.source) s += '<a href="' + esc(c.source) + '" target="_blank" rel="noopener">' + esc(c.title || '来源页面') + '</a>';
   else s += esc(c.title || '');
-  s += ' · ' + esc(c.author || '佚名') + ' · ' + esc(c.license || '');
+  s += ' · ' + esc(cleanAuthor(c.author) || '佚名') + ' · ' + esc(c.license || '');
   return s;
 }
 
@@ -401,7 +401,7 @@ function buildCredits() {
   const rows = Object.keys(credits).sort().map(function (k) {
     const c = credits[k];
     const where = c.lesson ? ('课时 ' + (lessonIndex[c.lesson] ? lessonIndex[c.lesson].stage.title + ' / ' + lessonIndex[c.lesson].lesson.title : c.lesson)) : ('练习 ' + (c.use || ''));
-    return '<tr><td>' + esc(where) + '</td><td>' + (c.source ? '<a href="' + esc(c.source) + '" target="_blank" rel="noopener">' + esc(c.title || '来源页面') + '</a>' : esc(c.title || '')) + '</td><td>' + esc(c.author || '佚名') + '</td><td>' + (c.licenseUrl ? '<a href="' + esc(c.licenseUrl) + '" target="_blank" rel="noopener">' + esc(c.license || '') + '</a>' : esc(c.license || '')) + '</td></tr>';
+    return '<tr><td>' + esc(where) + '</td><td>' + (c.source ? '<a href="' + esc(c.source) + '" target="_blank" rel="noopener">' + esc(c.title || '来源页面') + '</a>' : esc(c.title || '')) + '</td><td>' + esc(cleanAuthor(c.author) || '佚名') + '</td><td>' + (c.licenseUrl ? '<a href="' + esc(c.licenseUrl) + '" target="_blank" rel="noopener">' + esc(c.license || '') + '</a>' : esc(c.license || '')) + '</td></tr>';
   }).join('');
   const main = render(tpl('credits.html'), { p: '', rows: rows, count: Object.keys(credits).length });
   writeOut('credits.html', layout({ title: '图片来源与许可', desc: '站内所有真实照片的作者、来源与许可。', prefix: '', active: '', main: main }));

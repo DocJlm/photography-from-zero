@@ -41,17 +41,31 @@
       <p class="eyebrow">阶段 8 · 专业进阶与方向选修 · 第 6 课</p>
       <h1>打印与输出</h1>
       <p class="lead">尺寸、分辨率与纸张</p>
-      <p class="lesson-meta"><span class="badge" data-lesson-state>未学完</span><span>约 8 分钟</span></p>
+      <p class="lesson-meta"><span class="badge" data-lesson-state>未学完</span><span>约 10 分钟</span></p>
     </header>
-    <figure class="lesson-figure"><img src="../../assets/img/placeholder.svg" alt="打印与输出" width="1200" height="750" loading="lazy" decoding="async"></figure>
-    <div class="lesson-body"><h2 class="sr-only">正文</h2><p class="placeholder-note">这一课的内容正在编写中。</p></div>
+    <figure class="lesson-figure"><img src="../../assets/img/placeholder.svg" alt="桌上摊开的彩色照片打印样张，旁边是刚输出的相纸和剪刀" width="1200" height="750" loading="lazy" decoding="async"></figure>
+    <div class="lesson-body"><h2 class="sr-only">正文</h2><p>屏幕上调得再好，最后还是要落到实物上。打印是最容易让「完美照片」出洋河的环节——因为打印不是把像素画出来，而是把颜色交给另一套系统重新解释一遍。</p>
+<h3>尺寸决定需要多少像素</h3>
+<p>第一件事是算像素。印刷用的分辨率单位是 dpi（每英寸点数），常见印刷大约需要 300 dpi。</p>
+<p>算法很简单：像素数 = 打印尺寸（英寸）× 300。比如要打一张 10×15 英寸的照片，就需要大约 3000×4500 像素的原始文件。一张 2400×3600 像素的照片，300 dpi 下能印到 8×12 英寸左右。</p>
+<p>放大打印则会露馅：像素不够时照片会被放大插值，看起来发虚发软。所以在拍摄时就想清楚用途：只发社交平台，一两千万像素通常够用；要大幅输出，就得更高分辨率，或者接受后期插值的结果。</p>
+<h3>纸张决定质感</h3>
+<p>纸不只是颜色差别。</p>
+<ul><li>光面（Glossy）：反射强、颜色鲜艳、对比强，适合色彩饱满的照片，但斜着看会有反光。</li><li>哑面（Matte）：反光柔和，层次细腻，适合人像和风光，缺点是颜色可能显得偏灰。</li><li>艺术纸（Fine Art）：有明显纹理，有哑光、绸面、粗糙等表面，适合黑白色调和大画幅，视觉上更有质感。</li></ul>
+<p>选纸时最好先打小样，或者在店里看实样。屏幕上再准也不代表纸上一样。</p>
+<h3>色彩管理：让屏幕和纸对上</h3>
+<p>屏幕用光发光，纸靠反射光呈现颜色，两者天然对不上。色彩管理（Color Management）就是一套翻译规则，核心是色彩空间（Color Space），也就是颜色能被记录和表达的「范围」。</p>
+<p>sRGB 是网络和大多数显示器的标准；Adobe RGB 的范围更大，能记录更饱和的颜色，但只有标定过的显示器才显示得准。导出前要告诉软件这份文件给谁看：发网上用 sRGB，送印厂且对方设备专业，可以考虑 Adobe RGB。</p>
+<p>打印前按实际尺寸输出一次预览，检查裁切边缘和颜色，是最省事的做法。导出设置的细节见 <a href="../../lessons/post/color-management.html">色彩管理与导出</a>。</p>
+<blockquote><p>打印不是终点，是另一种创作的开始——同一张照片换一种纸，就是另一张作品。</p></blockquote></div>
     <section class="keypoints" aria-labelledby="kp-title">
       <h2 id="kp-title">要点小结</h2>
-      <p class="placeholder-note">待补充</p>
+      <ul><li>印刷分辨率按 300 dpi 估算：像素数 = 英寸尺寸 × 300。</li><li>像素不够就放大，打印会发虚；用途决定你该拍多少像素。</li><li>纸张决定质感：光面鲜艳、哑面柔和、艺术纸有纹理。</li><li>屏幕和纸的发光方式不同，必须靠色彩管理翻译，注意色彩空间。</li><li>打印前按实际尺寸预览一遍，检查裁切和颜色。</li></ul>
     </section>
     <section class="exercise" aria-labelledby="ex-title">
       <h2 id="ex-title">练习</h2>
-      <p class="placeholder-note">待补充</p>
+      <p>挑三张自己的照片，分别是色彩鲜艳的、静物的和黑白或低饱和的。在网上或打印店里各打一张小样，用三种不同的纸（光面、哑面、艺术纸或最接近的替代），然后把同一张照片的三个版本并排放在一起看。</p>
+<ul><li>同一张照片在不同纸上，差别最明显的是颜色还是质感？</li><li>哪种纸让画面显得更「贵」？为什么？</li><li>有没有哪张照片在纸上不如屏幕上好看，问题出在颜色还是尺寸？</li></ul>
       <label class="check"><input type="checkbox" data-homework="printing"><span>我完成了这个练习</span></label>
     </section>
     <section class="quiz" aria-labelledby="qz-title">
@@ -68,7 +82,7 @@
     </details>
   </article>
 </div>
-<script type="application/json" id="quiz-data">[]</script>
+<script type="application/json" id="quiz-data">[{"q":"按 300 dpi 印刷，一张 2400×3600 像素的照片大约能印到多大？","options":["8×12 英寸","4×6 英寸","16×24 英寸","24×36 英寸"],"answer":0,"explain":"2400 除以 300 等于 8，3600 除以 300 等于 12，所以大约是 8×12 英寸。"},{"q":"把像素不足的照片放大打印，通常会出现什么结果？","options":["颜色变得非常饱和","画面发虚发软，细节经不起近看","对比度自动提高","色温自动变准"],"answer":1,"explain":"放大靠插值补出不存在的细节，线条会变软、颗粒会变脏。要大幅输出就该在拍摄时留足像素。"},{"q":"下面关于纸张的说法，哪一项是对的？","options":["哑面纸反光最强，颜色最鲜艳","光面纸反光柔和，适合所有题材","艺术纸有纹理，适合黑白色调和大画幅","纸张只影响颜色，不影响质感"],"answer":2,"explain":"光面反光强、颜色艳；哑面反光柔和、层次细腻；艺术纸靠表面纹理增加质感。"},{"q":"屏幕上颜色很准，打印出来却不一样，最主要的原因是？","options":["屏幕和纸的发光方式不同，需要色彩管理做翻译","照片的分辨率太高","打印机的分辨率不够","照片一定是 JPG 格式"],"answer":0,"explain":"屏幕自发光，纸靠反射，两者对同一组数值的解释不同。色彩空间和打印机的色彩配置共同决定最终效果。"},{"q":"准备把照片发到社交平台，导出时更合适的色彩空间是？","options":["sRGB","Adobe RGB","CMYK","任意都行"],"answer":0,"explain":"sRGB 是网络和大多数显示器的通用标准；CMYK 是印刷用的，Adobe RGB 范围更大但不是所有屏幕都能正确显示。"}]</script>
 </main>
 <footer class="site-footer">
   <div class="wrap footer-inner">

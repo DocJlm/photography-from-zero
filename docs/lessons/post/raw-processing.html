@@ -41,17 +41,66 @@
       <p class="eyebrow">阶段 7 · 后期 · 第 2 课</p>
       <h1>RAW 处理</h1>
       <p class="lead">曝光、白平衡与对比的先后顺序</p>
-      <p class="lesson-meta"><span class="badge" data-lesson-state>未学完</span><span>约 8 分钟</span></p>
+      <p class="lesson-meta"><span class="badge" data-lesson-state>未学完</span><span>约 9 分钟</span></p>
     </header>
-    <figure class="lesson-figure"><img src="../../assets/img/placeholder.svg" alt="RAW 处理" width="1200" height="750" loading="lazy" decoding="async"></figure>
-    <div class="lesson-body"><h2 class="sr-only">正文</h2><p class="placeholder-note">这一课的内容正在编写中。</p></div>
+    <figure class="lesson-figure"><img src="../../assets/img/placeholder.svg" alt="逆光的高调风景，天空大面积发亮、前景山峦压暗" width="1200" height="750" loading="lazy" decoding="async"></figure>
+    <div class="lesson-body"><h2 class="sr-only">正文</h2><p>RAW 是感光元件记下的原始数据：每个像素记录的是「这里接收到多少光」，而不是「这里应该是什么颜色」。你平时看到的 JPEG，其实是相机（或手机）已经替你做完了一次决定：套了白平衡、压了高光、锐化了边缘。</p>
+<p>RAW 保留的是「还没被决定」的状态，所以后期才有空间。</p>
+<h3>能调什么，不能调什么</h3>
+<p>能调的东西很多：曝光、白平衡、对比度、高光与阴影、色调、饱和度、锐化、降噪。</p>
+<p>调不了的东西也很明确。高光已经溢出的那片天空，在 RAW 里同样没有信息，因为传感器那一刻就只收到了这么多光；暗部压成死黑的阴影同理。<a href="../../lessons/exposure/dynamic-range.html">动态范围</a> 之外的亮度，现场根本没记录下来，后期变不出来。</p>
+<p>另外，构图、光线方向、人物表情是按下快门那一刻就定下的，后期最多做一次重新裁切，救不回没拍到的东西。</p>
+<h3>顺序为什么重要</h3>
+<p>RAW 处理的固定顺序是：先曝光，再白平衡，然后对比度与色调曲线，再做颜色，最后才是锐化。</p>
+<p>先说曝光，因为亮度决定了颜色的观感。同样一块红布，在暗处会显得发闷发紫，在正常亮度下才看得出它是红。所以先把曝光调到看着舒服，再去判断颜色偏不偏。</p>
+<p>再说白平衡，因为它决定这张照片里所有「中性色」是否中性。偏黄的 RAW 在校正之前调饱和度，只会把黄推得更黄。</p>
+<p>对比度和色调曲线放在颜色之后：对比度改变的是明暗关系，在颜色还没定下来时加大对比，很容易让画面发脏。</p>
+<h3>一张底子差的 RAW 能救回多少</h3>
+<p>一般情况下，能救回一两档的曝光失误和明显的偏色，这正是拍 RAW 的意义。</p>
+<p>但欠曝太多就不行了。如果欠曝超过三四档，暗部只剩噪点和色块，无论怎么提亮都是一片脏东西。这时请回头看 <a href="../../lessons/exposure/histogram.html">直方图</a>：如果左端已经压死，就是没救的。高光溢出同理，右端顶死就没有细节可取。</p>
+<figure class="diagram"><svg viewBox="0 0 620 300" role="img" aria-label="RAW 处理示意图：原始数据在最左边，参数调整在中间，渲染结果在右边，虚线表示每次修改参数都从原始数据重新计算">
+  <g font-family="sans-serif" font-size="14" fill="currentColor">
+    <g fill="none" stroke="currentColor" stroke-width="1.6">
+      <rect x="20" y="90" width="170" height="90" rx="8"/>
+      <rect x="270" y="90" width="160" height="90" rx="8"/>
+      <rect x="500" y="90" width="100" height="90" rx="8"/>
+      <path d="M195 135 L262 135 M256 129 L264 135 L256 141" stroke-width="1.6"/>
+      <path d="M435 135 L492 135 M486 129 L494 135 L486 141" stroke-width="1.6"/>
+      <path d="M350 185 L350 250 L105 250" stroke-dasharray="5 4" stroke-width="1.4"/>
+      <path d="M113 244 L105 250 L113 256" stroke-width="1.4"/>
+    </g>
+    <g text-anchor="middle" font-size="16">
+      <text x="105" y="122">RAW 原始数据</text>
+      <text x="350" y="122">参数（快照）</text>
+      <text x="550" y="122">显示结果</text>
+    </g>
+    <g font-size="13" text-anchor="middle" opacity="0.85">
+      <text x="105" y="146">只有光量</text>
+      <text x="105" y="166">没有颜色</text>
+      <text x="350" y="146">曝光 白平衡</text>
+      <text x="350" y="166">曲线 锐化</text>
+      <text x="550" y="146">成品</text>
+      <text x="550" y="166">JPEG 等</text>
+      <text x="228" y="272">每改一次参数，都从原始数据重新计算</text>
+    </g>
+    <g fill="#b45309">
+      <circle cx="270" cy="135" r="7"/>
+      <circle cx="500" cy="135" r="7"/>
+    </g>
+  </g>
+</svg></figure>
+<blockquote><p>后期能修正参数，不能修正现场。像素没记录下来的亮度，谁也变不出来。</p></blockquote>
+<h3>保留 RAW 还是导出 JPEG</h3>
+<p>RAW 文件更大，占硬盘，也没法直接发朋友圈。但它是唯一能反复调整的底稿。习惯做法是：RAW 留在硬盘和备份盘里，平时分享用导出的小图。</p>
+<p>另外注意别把原片删了只留 JPEG。你从 JPEG 往回修，很多余地就没了——相机那次套错的白平衡，已经烤进了每一个像素。</p></div>
     <section class="keypoints" aria-labelledby="kp-title">
       <h2 id="kp-title">要点小结</h2>
-      <p class="placeholder-note">待补充</p>
+      <ul><li>RAW 记录的是光量不是颜色，所以后期才有调整空间。</li><li>修不了的是已经死白、死黑的高光阴影，以及没拍到的东西。</li><li>顺序固定：曝光 → 白平衡 → 对比度与曲线 → 颜色 → 锐化。</li><li>欠曝三四档以上、暗部已压死的 RAW 基本救不回来，要靠直方图判断。</li><li>RAW 是唯一可反复调整的底稿，导出的小图不能替代它。</li></ul>
     </section>
     <section class="exercise" aria-labelledby="ex-title">
       <h2 id="ex-title">练习</h2>
-      <p class="placeholder-note">待补充</p>
+      <p>挑 3 张 RAW（或格式接近 RAW 的原片）：一张欠曝、一张过曝、一张偏色。按「曝光 → 白平衡 → 对比度 → 颜色 → 锐化」的顺序各修一遍，每修完一步另存一个版本。修完把三张放在一起，对比每一步前后的直方图位置变化。</p>
+<ul><li>曝光调整后，白平衡是不是变得更容易判断？</li><li>哪一张救不回来？你是从直方图的哪一端看出来的？</li><li>如果先拉饱和度再修白平衡，结果和你现在的顺序有什么不同？</li></ul>
       <label class="check"><input type="checkbox" data-homework="raw-processing"><span>我完成了这个练习</span></label>
     </section>
     <section class="quiz" aria-labelledby="qz-title">
@@ -68,7 +117,7 @@
     </details>
   </article>
 </div>
-<script type="application/json" id="quiz-data">[]</script>
+<script type="application/json" id="quiz-data">[{"q":"RAW 文件里每个像素实际记录的是什么？","options":["相机套好白平衡后的成品颜色","JPEG 的压缩数据","每个像素接收到的光线量","相机自动对焦算出的主体位置"],"answer":2,"explain":"RAW 保存的是感光元件记录的光量，颜色是后期根据白平衡等参数算出来的，所以可以重新调整。"},{"q":"下面哪个问题后期基本救不回来？","options":["整体偏色","画面偏软不锐利","高光溢出成死白","背景比较杂乱"],"answer":2,"explain":"高光溢出意味着传感器那一刻就没记录到更多亮度，RAW 里同样没有信息；偏色、软和杂乱都能在后期处理。"},{"q":"RAW 处理时应该先做哪一步？","options":["先把曝光和白平衡调准","先加饱和度","先锐化","先裁切"],"answer":0,"explain":"亮度决定了颜色的观感，同一种偏色在不同亮度下完全不同，所以曝光和白平衡必须排在前面。"},{"q":"「非破坏性编辑」指的是什么？","options":["在原文件上直接覆盖保存","把原图另存一份后随便改","导出时另选一种格式","每次改动都基于原始数据重新计算，原文件保持不动"],"answer":3,"explain":"软件保存的是一组参数，随时可以回到原点重调；真正的覆盖保存一旦做错就找不回来了。"}]</script>
 </main>
 <footer class="site-footer">
   <div class="wrap footer-inner">

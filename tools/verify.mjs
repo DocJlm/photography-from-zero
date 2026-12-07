@@ -96,7 +96,7 @@ function pageAudit() {
       }
       continue;
     }
-    if (tag === 'svg' || tag === 'path' || tag === 'circle' || tag === 'rect' || tag === 'canvas') continue;
+    if (tag === 'svg' || tag === 'path' || tag === 'circle' || tag === 'rect' || tag === 'canvas' || tag === 'text' || tag === 'tspan' || tag === 'g' || tag === 'line' || tag === 'polygon' || tag === 'polyline' || tag === 'ellipse' || tag === 'use' || tag === 'defs') continue;
     var rect = el.getBoundingClientRect();
     if (rect.width > 0 && rect.right > window.innerWidth + 1 && !scrollableAncestor(el)) {
       out.textOverflow.push(tag + (el.className ? '.' + String(el.className).split(' ')[0] : '') + ' 超出视口 ' + Math.round(rect.right - window.innerWidth) + 'px：' + snippet(el));
@@ -137,6 +137,19 @@ async function checkPage(browser, rel, size, shotsDir) {
     await page.close();
     return;
   }
+  // 触发并等待懒加载图片，否则下面的审计会把「还没加载」误判成「加载失败」
+  await page.evaluate(async function () {
+    var step = Math.max(200, Math.floor(window.innerHeight * 0.8));
+    for (var y = 0; y < document.body.scrollHeight; y += step) { window.scrollTo(0, y); await new Promise(function (r) { setTimeout(r, 60); }); }
+    window.scrollTo(0, 0);
+    var imgs = Array.prototype.slice.call(document.images);
+    imgs.forEach(function (im) { if (im.loading === 'lazy') im.loading = 'eager'; });
+    await Promise.all(imgs.map(function (im) {
+      if (im.complete) return null;
+      return new Promise(function (r) { im.addEventListener('load', r); im.addEventListener('error', r); setTimeout(r, 8000); });
+    }));
+    window.scrollTo(0, 0);
+  });
   const a = await page.evaluate(pageAudit);
   if (a.overflowX) add(rel, '横向滚动', 'scrollWidth ' + a.scrollWidth + ' > 视口 ' + a.innerWidth, size);
   a.textOverflow.slice(0, 6).forEach(function (x) { add(rel, '文字溢出', x, size); });
@@ -149,7 +162,7 @@ async function checkPage(browser, rel, size, shotsDir) {
   if (!a.hasMain) add(rel, '缺少 main', '页面没有 main 地标', size);
   errs.forEach(function (x) { add(rel, '脚本或请求错误', x, size); });
   if (shotsDir) {
-    const file = path.join(shotsDir, rel.replace(/[\/]/g, '__').replace(/\.html$/, '') + '.jpg');
+    const file = path.join(shotsDir, size, rel.replace(/[\/]/g, '__').replace(/\.html$/, '') + '.jpg');
     try { await page.screenshot({ path: file, type: 'jpeg', quality: 70 }); } catch (e) { add(rel, '截图失败', e.message, size); }
   }
   await page.close();
