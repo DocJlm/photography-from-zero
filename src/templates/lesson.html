@@ -1,0 +1,35 @@
+<div class="wrap lesson-layout">
+  <nav class="breadcrumb" aria-label="面包屑"><a href="{{p}}index.html">首页</a><span aria-hidden="true">/</span><a href="{{stageUrl}}">{{stageTitle}}</a><span aria-hidden="true">/</span><span aria-current="page">第 {{lessonNumber}} 课</span></nav>
+  <article class="lesson" data-lesson="{{lessonId}}" data-stage="{{stageId}}">
+    <header class="lesson-head">
+      <p class="eyebrow">阶段 {{stageNumber}} · {{stageTitle}} · 第 {{lessonNumber}} 课</p>
+      <h1>{{title}}</h1>
+      <p class="lead">{{summary}}</p>
+      <p class="lesson-meta"><span class="badge" data-lesson-state>未学完</span><span>约 {{minutes}} 分钟</span></p>
+    </header>
+    {{figure}}
+    <div class="lesson-body"><h2 class="sr-only">正文</h2>{{body}}</div>
+    <section class="keypoints" aria-labelledby="kp-title">
+      <h2 id="kp-title">要点小结</h2>
+      {{keypoints}}
+    </section>
+    <section class="exercise" aria-labelledby="ex-title">
+      <h2 id="ex-title">练习</h2>
+      {{exercise}}
+      <label class="check"><input type="checkbox" data-homework="{{lessonId}}"><span>我完成了这个练习</span></label>
+    </section>
+    <section class="quiz" aria-labelledby="qz-title">
+      <h2 id="qz-title">测验</h2>
+      <div data-quiz-root></div>
+    </section>
+    <footer class="lesson-foot">
+      <button type="button" class="btn btn-primary" data-complete="{{lessonId}}" aria-pressed="false">标记为已学完</button>
+      <nav class="pager" aria-label="课时导航">{{prev}}{{next}}</nav>
+    </footer>
+    <details class="stage-nav">
+      <summary>本阶段全部课时</summary>
+      <ol>{{stageLessons}}</ol>
+    </details>
+  </article>
+</div>
+<script type="application/json" id="quiz-data">{{quizJson}}</script>

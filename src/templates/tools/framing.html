@@ -1,0 +1,37 @@
+<div class="wrap">
+  <nav class="breadcrumb" aria-label="面包屑"><a href="{{p}}index.html">首页</a><span aria-hidden="true">/</span><a href="{{p}}tools/index.html">互动工具</a><span aria-hidden="true">/</span><span aria-current="page">取景构图练习</span></nav>
+  <header class="page-head">
+    <h1>取景构图练习</h1>
+    <p class="lead">在照片上拖动取景框，练习把主体放在三分线附近、给头顶留白、把地平线放稳。裁切框就是你的取景器。</p>
+  </header>
+  <div class="sim" id="sim-framing">
+    <div class="sim-stage">
+      <canvas id="framingCanvas" width="960" height="640" role="img" aria-label="取景练习照片，上面有一个可拖动的取景框"></canvas>
+      <p class="sim-status" id="framingGoal"></p>
+      <ul class="feedback-list" id="framingFeedback" aria-live="polite"></ul>
+    </div>
+    <div class="sim-controls">
+      <p class="muted" id="framingCounter"></p>
+      <div class="toolbar">
+        <button type="button" class="btn btn-primary" id="framingCheck">检查取景</button>
+        <button type="button" class="btn" id="framingReset">重置</button>
+        <button type="button" class="btn" id="framingGuides" aria-pressed="true">参考线：开</button>
+      </div>
+      <div class="toolbar">
+        <button type="button" class="btn btn-small" id="framingPrev">上一题</button>
+        <button type="button" class="btn btn-small" id="framingNext">下一题</button>
+      </div>
+      <p class="sim-canvas-note">操作：拖动框内区域移动取景框，拖动右下角圆点缩放。手机上也一样。</p>
+    </div>
+  </div>
+  <section class="prose">
+    <h2>怎么练</h2>
+    <ul>
+      <li>先关掉参考线，凭眼力摆一次，再打开参考线检查自己差多少。</li>
+      <li>检查结果里的每一条都对应一个构图原则：主体位置、头顶留白、地平线。</li>
+      <li>同一张照片可以反复裁出不同的取景，想清楚你要表达什么再下手。</li>
+    </ul>
+    <p>对应课时：<a href="{{p}}lessons/composition/framing-basics.html">取景</a>、<a href="{{p}}lessons/composition/rule-of-thirds.html">三分法</a>、<a href="{{p}}lessons/composition/balance-space.html">平衡与留白</a>。</p>
+  </section>
+</div>
+<script type="application/json" id="framing-data">{{framingJson}}</script>

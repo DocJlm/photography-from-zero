@@ -1,0 +1,62 @@
+[
+  {
+    "id": "framing-1",
+    "title": "三分法：把孤树放在三分线",
+    "image": "framing-1.jpg",
+    "alt": "一棵孤树站在绿色田野中央，背景是蓝天白云",
+    "goal": "把树放在左或右三分线附近，地平线贴近上或下三分线，树冠和树根都要留在画面里。",
+    "subject": {
+      "x": 0.33,
+      "y": 0.245,
+      "w": 0.36,
+      "h": 0.535
+    },
+    "horizon": 0.48,
+    "thirdsAxis": "x",
+    "checks": [
+      "subject-in-frame",
+      "subject-third",
+      "horizon-third"
+    ]
+  },
+  {
+    "id": "framing-2",
+    "title": "人物：位置与头顶留白",
+    "image": "framing-2.jpg",
+    "alt": "日落时分，一个人站在海边沙滩上的剪影",
+    "goal": "把人物放在左或右三分线附近，头顶留出一点空间，不要裁掉头和脚。",
+    "subject": {
+      "x": 0.448,
+      "y": 0.3,
+      "w": 0.079,
+      "h": 0.435
+    },
+    "horizon": 0.565,
+    "thirdsAxis": "x",
+    "checks": [
+      "subject-in-frame",
+      "subject-third",
+      "headroom"
+    ]
+  },
+  {
+    "id": "framing-3",
+    "title": "小主体：远处的人和车",
+    "image": "framing-3.jpg",
+    "alt": "湖边一条沙嘴伸向水中，远处停着一辆红色面包车，旁边站着一个人",
+    "goal": "把远处的人和车放在三分线附近，地平线贴近三分线。主体很小，取景框可以裁得小一些。",
+    "subject": {
+      "x": 0.455,
+      "y": 0.625,
+      "w": 0.085,
+      "h": 0.055
+    },
+    "horizon": 0.592,
+    "thirdsAxis": "x",
+    "checks": [
+      "subject-in-frame",
+      "subject-third",
+      "horizon-third"
+    ]
+  }
+]

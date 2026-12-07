@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>自动对焦是怎么工作的 | 光影课堂</title>
+<meta name="description" content="相位、对比度与混合对焦">
+<meta name="color-scheme" content="light dark">
+<script>(function(){try{var t=localStorage.getItem('pl.theme');if(t==='dark'||t==='light')document.documentElement.setAttribute('data-theme',t);}catch(e){}})();</script>
+<link rel="icon" href="../../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../assets/css/style.css">
+
+</head>
+<body class="page-lesson" >
+<a class="skip-link" href="#main">跳到正文</a>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="../../index.html">
+      <svg class="brand-mark" viewBox="0 0 32 32" width="28" height="28" aria-hidden="true" focusable="false"><rect x="2" y="8" width="28" height="20" rx="4" fill="currentColor"/><circle cx="16" cy="18" r="6.5" fill="var(--bg)"/><rect x="11" y="4" width="10" height="5" rx="2" fill="currentColor"/></svg>
+      <span>光影课堂</span>
+    </a>
+    <button class="nav-toggle icon-btn" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="打开主菜单">
+      <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18" stroke="currentColor" stroke-width="2" stroke-linecap="round" fill="none"/></svg>
+    </button>
+    <nav id="site-nav" class="site-nav" aria-label="主导航"><ul><li><a href="../../index.html">首页</a></li><li><a href="../../courses.html" aria-current="page">课程体系</a></li><li><a href="../../tools/index.html">互动工具</a></li><li><a href="../../gear/index.html">器材选型</a></li><li><a href="../../progress.html">我的进度</a></li></ul></nav>
+    <div class="header-actions">
+      <button class="icon-btn" type="button" data-open-search aria-label="站内搜索">
+        <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="11" cy="11" r="6.5" stroke="currentColor" stroke-width="2" fill="none"/><path d="M16 16l5 5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      </button>
+      <button class="icon-btn" type="button" data-toggle-theme aria-label="切换深色或浅色外观">
+        <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z" stroke="currentColor" stroke-width="2" fill="none" stroke-linejoin="round"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main"><div class="wrap lesson-layout">
+  <nav class="breadcrumb" aria-label="面包屑"><a href="../../index.html">首页</a><span aria-hidden="true">/</span><a href="../../stages/focus.html">对焦与景深</a><span aria-hidden="true">/</span><span aria-current="page">第 1 课</span></nav>
+  <article class="lesson" data-lesson="autofocus-basics" data-stage="focus">
+    <header class="lesson-head">
+      <p class="eyebrow">阶段 3 · 对焦与景深 · 第 1 课</p>
+      <h1>自动对焦是怎么工作的</h1>
+      <p class="lead">相位、对比度与混合对焦</p>
+      <p class="lesson-meta"><span class="badge" data-lesson-state>未学完</span><span>约 8 分钟</span></p>
+    </header>
+    <figure class="lesson-figure"><img src="../../assets/img/lessons/autofocus-basics.jpg" alt="摄影师把相机举到眼前，镜头正对着被拍摄的人" width="1200" height="800" loading="lazy" decoding="async"><figcaption>照片：<a href="https://commons.wikimedia.org/wiki/File:Camera_pointed_at_the_camera_(Unsplash).jpg" target="_blank" rel="noopener">Camera pointed at the camera (Unsplash)</a> · Redd Angelo reddangelo16 · CC0</figcaption></figure>
+    <div class="lesson-body"><h2 class="sr-only">正文</h2><p>相机对焦，说到底只做一件事：把镜头前后挪到某个精确的位置，让你想拍清楚的那个点，恰好成像在感光元件上。挪早了半步是虚的，挪晚了半步也是虚的，只有正好落在那个点上才清楚。自动对焦（Autofocus，AF）就是让相机自己完成这个微调，而不是让你凭手感转对焦环。</p>
+<h3>相位检测：先算出该往哪挪</h3>
+<p>相位检测（Phase-detection AF）用的是人眼看世界的原理。你伸出一根食指，轮流闭上左眼和右眼去看，会发现它在远近距离不同时会有位置差；两眼一起看时，这个差异就消失了。相机把这件事做成了电子版：取景器里有一块专用的对焦感应元件，把被摄体反射回来的光拆成左右两组，比较两组光的相位差，就能算出焦点该往哪个方向偏、偏多少。</p>
+<p>这条路的好处是快，相机几乎一次就能推到准确位置。代价是它需要一块专用元件，所以传统单反的取景器里能看见一个专门的对焦屏，而大多数可换镜头相机没有这块元件，只能用下面第二种办法。</p>
+<h3>对比度检测：来回试，谁更清楚</h3>
+<p>对比度检测（Contrast-detection AF）不看相位，只看画面本身。相机让感光元件反复采样，比较相邻两次画面的细节对比：明暗边界越锐利，反差越大。当反差达到最大时画面最清晰，那就是焦点。</p>
+<figure class="diagram"><svg viewBox="0 0 600 300" role="img" aria-label="相位检测与对比度检测对比示意图：左边两个感应点上的像互相错开，右边对比度曲线在最高点达到最清晰">
+  <g font-family="sans-serif" fill="currentColor">
+    <text x="145" y="30" font-size="18" text-anchor="middle">相位检测</text>
+    <text x="440" y="30" font-size="18" text-anchor="middle">对比度检测</text>
+  </g>
+  <line x1="60" y1="70" x2="60" y2="170" stroke="currentColor" stroke-width="2"/>
+  <line x1="230" y1="70" x2="230" y2="170" stroke="currentColor" stroke-width="2"/>
+  <circle cx="105" cy="110" r="8" fill="#b45309"/>
+  <circle cx="175" cy="110" r="8" fill="none" stroke="#b45309" stroke-width="3"/>
+  <path d="M105 110 L175 110" stroke="#b45309" stroke-width="2" stroke-dasharray="4 4"/>
+  <g font-family="sans-serif" fill="currentColor" font-size="14">
+    <text x="145" y="205" text-anchor="middle">两个像错开，方向和距离</text>
+    <text x="145" y="228" text-anchor="middle">都能直接算出来</text>
+    <text x="145" y="262" text-anchor="middle">快，但需要专用元件</text>
+  </g>
+  <line x1="330" y1="175" x2="560" y2="175" stroke="currentColor" stroke-width="2"/>
+  <line x1="330" y1="70" x2="330" y2="175" stroke="currentColor" stroke-width="2"/>
+  <path d="M330 162 Q400 155 445 88 Q480 125 560 158" fill="none" stroke="currentColor" stroke-width="2"/>
+  <circle cx="445" cy="88" r="7" fill="#b45309"/>
+  <g font-family="sans-serif" fill="currentColor" font-size="14">
+    <text x="445" y="205" text-anchor="middle">反复试，反差最大处</text>
+    <text x="445" y="228" text-anchor="middle">就是焦点</text>
+    <text x="445" y="262" text-anchor="middle">慢，但不需要额外硬件</text>
+  </g>
+</svg></figure>
+<p>好处是它不依赖任何额外硬件，只要感光元件能读出画面就能用，所以手机和早期无反相机全都靠它。坏处是它得一步一步试，像在黑暗中摸楼梯，来回几次才知道哪一级台阶最清楚，因此速度慢，也更容易出现「来回拉」。</p>
+<h3>混合对焦：先快后准</h3>
+<p>现在的无反相机大多用混合对焦（Hybrid AF）：让感光元件自己同时承担相位检测和对比度检测两件事。相位部分先快速判断焦点大概在哪，再由对比度部分做最后的微调。这样既有单反的速度，又没有取景器的体积限制，而且整块对焦元件都参与了成像，暗光下的表现也比纯对比度好很多。</p>
+<h3>为什么相机会「来回拉」</h3>
+<p>对焦过程中那阵细微的嗡嗡声，就是镜头里的对焦组在来回移动。它之所以犹豫，通常是因为场景里没有明确的边界：纯白的墙、一片雾、剪影里的暗部，这些地方没有细节可比，传感器读到的反差几乎处处相同，它就找不到那个最锐利的位置，只能来回试探。</p>
+<p>这时候有两个办法：一是换手动对焦，自己指定一个确实有纹理的地方；二是换一个反差更强的背景，比如让人站在窗框边、门洞前，让镜头能找到明确的边界。</p>
+<blockquote><p>判断一台相机对焦好不好，最简单的办法是看它在你不想动的时候会不会动。</p></blockquote></div>
+    <section class="keypoints" aria-labelledby="kp-title">
+      <h2 id="kp-title">要点小结</h2>
+      <ul><li>自动对焦的本质是把镜头推到让主体成像在感光元件上的那个精确位置。</li><li>相位检测靠比较两路光的相位差，一次就能算出方向和距离，快但需要专用元件。</li><li>对比度检测靠反复试反差最大的地方，慢但不需要额外硬件，是手机和早期无反的主力。</li><li>混合对焦用相位快速定位、对比度精细微调，是现在最常见的方案。</li><li>没有边界和纹理的场景最容易让自动对焦犹豫，此时改手动或换背景更可靠。</li></ul>
+    </section>
+    <section class="exercise" aria-labelledby="ex-title">
+      <h2 id="ex-title">练习</h2>
+      <p>今天专门练一次「听对焦」。找一面纯白的墙，在离墙大约一米处放一个杯子，用自动对焦拍十张，观察对焦声音和照片清晰度。然后把相机贴到玻璃上拍窗外同样的场景各五张，对比差别。</p>
+<ul><li>对着白墙时，镜头有没有反复来回移动？</li><li>隔着玻璃拍时，焦点跑到了玻璃还是窗外？</li><li>有没有哪张白墙照片意外地清楚，取决于什么？</li></ul>
+      <label class="check"><input type="checkbox" data-homework="autofocus-basics"><span>我完成了这个练习</span></label>
+    </section>
+    <section class="quiz" aria-labelledby="qz-title">
+      <h2 id="qz-title">测验</h2>
+      <div data-quiz-root></div>
+    </section>
+    <footer class="lesson-foot">
+      <button type="button" class="btn btn-primary" data-complete="autofocus-basics" aria-pressed="false">标记为已学完</button>
+      <nav class="pager" aria-label="课时导航"><a class="pager-prev" href="../../lessons/exposure/exposure-practice.html"><span>上一课</span><strong>曝光实战：不同场景的曝光方案</strong></a><a class="pager-next" href="../../lessons/focus/focus-modes.html"><span>下一课</span><strong>对焦模式：单次、连续、自动</strong></a></nav>
+    </footer>
+    <details class="stage-nav">
+      <summary>本阶段全部课时</summary>
+      <ol><li class="is-current"><a href="../../lessons/focus/autofocus-basics.html" aria-current="page">自动对焦是怎么工作的</a></li><li><a href="../../lessons/focus/focus-modes.html">对焦模式：单次、连续、自动</a></li><li><a href="../../lessons/focus/focus-area.html">对焦区域：单点、区域、追踪</a></li><li><a href="../../lessons/focus/manual-focus.html">手动对焦与峰值对焦</a></li><li><a href="../../lessons/focus/depth-of-field.html">景深：什么决定虚化</a></li><li><a href="../../lessons/focus/bokeh.html">虚化与焦外</a></li><li><a href="../../lessons/focus/hyperfocal.html">超焦距：风光怎么做到全清晰</a></li><li><a href="../../lessons/focus/focus-practice.html">对焦实战：人像、运动、微距</a></li></ol>
+    </details>
+  </article>
+</div>
+<script type="application/json" id="quiz-data">[{"q":"相位检测自动对焦的工作方式更接近下面哪一种？","options":["反复移动镜头，找反差最大的位置","把画面切成一堆小块逐个试","直接用闪光灯测距离","比较两路光的相位差，算出该往哪挪"],"answer":3,"explain":"相位检测借用双眼视差的原理，比较左右两路光的相位差，一次就能算出方向和距离，所以特别快。"},{"q":"对比度检测的速度通常慢于相位检测，主要原因是？","options":["它需要反复试探才能找到反差最大的位置","它必须使用专门的取景器元件","它只能用于视频拍摄","它的耗电量更大"],"answer":0,"explain":"对比度检测靠一步一步试探来确定最锐利的位置，所以比直接计算的相位检测慢，也更容易出现来回拉。"},{"q":"拍一张全是白墙的照片时相机反复犹豫，最可能的原因是？","options":["快门速度设置得太快","墙上没有细节，相机的反差判断失去参照","ISO 数值调得过高","镜头没有装在卡口上"],"answer":1,"explain":"对比度检测需要边界和纹理来判断清晰度，纯白墙面处处反差相同，相机自然难以确定焦点。"},{"q":"混合对焦把两种检测方式结合起来的做法是？","options":["对比度检测先定位，相位检测只负责显示","两种检测各拍一张再合成","相位检测先粗定位，对比度检测再精细微调","两种检测完全同时取代感光元件"],"answer":2,"explain":"混合对焦先用相位检测快速定位大致位置，再用对比度检测修正到最清晰，兼顾了速度和精度。"}]</script>
+</main>
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <p><strong>光影课堂</strong> · 从零基础到专业级的摄影学习站</p>
+    <ul class="footer-links">
+      <li><a href="../../about.html">学习指南</a></li>
+      <li><a href="../../credits.html">图片来源与许可</a></li>
+      <li><a href="../../progress.html">我的进度</a></li>
+    </ul>
+    <p class="footer-note">学习进度只保存在这台设备的浏览器里。换设备或清理浏览器数据前，请到「我的进度」导出备份。</p>
+    <p class="footer-note">© 2026 光影课堂</p>
+  </div>
+</footer>
+
+<dialog class="search-dialog" id="search-dialog" aria-label="站内搜索">
+  <form class="search-head" method="dialog">
+    <label class="sr-only" for="search-input">搜索站内内容</label>
+    <input id="search-input" type="search" placeholder="搜索课时、器材、工具…" autocomplete="off">
+    <button class="icon-btn" type="submit" aria-label="关闭搜索">
+      <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2" stroke-linecap="round" fill="none"/></svg>
+    </button>
+  </form>
+  <ul class="search-results" id="search-results"></ul>
+  <p class="search-hint" id="search-hint">输入关键词，例如「光圈」「三分法」「微单」。</p>
+</dialog>
+<script src="../../assets/js/progress.js"></script>
+<script src="../../assets/js/quiz.js"></script>
+<script src="../../assets/js/app.js"></script>
+<script src="../../assets/js/search.js"></script>
+</body>
+</html>

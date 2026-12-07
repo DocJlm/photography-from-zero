@@ -1,0 +1,46 @@
+<div class="wrap">
+  <nav class="breadcrumb" aria-label="面包屑"><a href="{{p}}index.html">首页</a><span aria-hidden="true">/</span><a href="{{p}}tools/index.html">互动工具</a><span aria-hidden="true">/</span><span aria-current="page">焦段与透视模拟器</span></nav>
+  <header class="page-head">
+    <h1>焦段与透视模拟器</h1>
+    <p class="lead">换焦段、走近或走远，看取景范围和背景关系怎么变。透视只由距离决定，焦段只负责裁切画面。</p>
+  </header>
+  <div class="sim" id="sim-focal">
+    <div class="sim-stage">
+      <canvas id="focalCanvas" width="960" height="640" role="img" aria-label="取景器模拟画面：一个人站在中间，远处有树和楼房"></canvas>
+      <p class="sim-status" id="focalStatus" role="status"></p>
+      <canvas id="focalTop" width="960" height="220" role="img" aria-label="俯视示意图：相机、主体和背景的位置关系"></canvas>
+      <p class="sim-canvas-note">俯视示意图：下面是相机，中间是主体，上方是远处的树和楼。</p>
+    </div>
+    <div class="sim-controls">
+      <div class="field">
+        <label for="focalLength">焦段</label>
+        <output id="focalLengthOut" for="focalLength">50mm</output>
+        <input type="range" id="focalLength" min="0" max="6" step="1" value="3">
+      </div>
+      <div class="field">
+        <label for="focalDist">相机到主体的距离</label>
+        <output id="focalDistOut" for="focalDist">4.0 米</output>
+        <input type="range" id="focalDist" min="6" max="80" step="1" value="40">
+      </div>
+      <dl class="readout">
+        <dt>视角</dt><dd id="focalAngle">39.6°</dd>
+        <dt>主体占画面高度</dt><dd id="focalSubject">—</dd>
+        <dt>背景相对主体</dt><dd id="focalBg">—</dd>
+      </dl>
+      <div class="presets" role="group" aria-label="预设">
+        <button type="button" class="btn btn-small" data-fpreset="wide-near">广角贴近</button>
+        <button type="button" class="btn btn-small" data-fpreset="tele-far">长焦退远</button>
+        <button type="button" class="btn btn-small" data-fpreset="standard">标准半身</button>
+      </div>
+    </div>
+  </div>
+  <section class="prose">
+    <h2>怎么玩</h2>
+    <ul>
+      <li>把焦段固定在 50mm，只改距离：走近时背景变小变远，退远时背景变大变近。这就是透视。</li>
+      <li>把距离固定在 3 米，只改焦段：画面只是被裁切，背景和主体的关系不变。</li>
+      <li>点「广角贴近」和「长焦退远」，对比两张主体大小相近、背景却完全不同的照片是怎么来的。</li>
+    </ul>
+    <p>对应课时：<a href="{{p}}lessons/composition/perspective.html">透视</a>、<a href="{{p}}lessons/composition/focal-length-framing.html">焦段与取景</a>、<a href="{{p}}lessons/composition/shot-sizes.html">景别</a>。</p>
+  </section>
+</div>

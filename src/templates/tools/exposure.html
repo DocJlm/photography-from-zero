@@ -1,0 +1,63 @@
+<div class="wrap">
+  <nav class="breadcrumb" aria-label="面包屑"><a href="{{p}}index.html">首页</a><span aria-hidden="true">/</span><a href="{{p}}tools/index.html">互动工具</a><span aria-hidden="true">/</span><span aria-current="page">曝光三角模拟器</span></nav>
+  <header class="page-head">
+    <h1>曝光三角模拟器</h1>
+    <p class="lead">拖动光圈、快门、ISO，看同一个场景怎样变亮变暗、背景怎样变虚、骑车的人怎样拖影。</p>
+  </header>
+  <div class="sim" id="sim-exposure">
+    <div class="sim-stage">
+      <canvas id="expCanvas" width="960" height="600" role="img" aria-label="曝光模拟画面：山坡、树、站着的人和骑车的人"></canvas>
+      <p class="sim-status" id="expStatus" role="status"></p>
+    </div>
+    <div class="sim-controls">
+      <div class="field">
+        <label for="expAperture">光圈</label>
+        <output id="expApertureOut" for="expAperture">f/5.6</output>
+        <input type="range" id="expAperture" min="0" max="8" step="1" value="4">
+      </div>
+      <div class="field">
+        <label for="expShutter">快门</label>
+        <output id="expShutterOut" for="expShutter">1/125</output>
+        <input type="range" id="expShutter" min="0" max="13" step="1" value="5">
+      </div>
+      <div class="field">
+        <label for="expIso">ISO</label>
+        <output id="expIsoOut" for="expIso">100</output>
+        <input type="range" id="expIso" min="0" max="7" step="1" value="0">
+      </div>
+      <div class="field">
+        <label for="expScene">场景光线</label>
+        <select id="expScene">
+          <option value="15">晴天（明亮）</option>
+          <option value="12" selected>多云（柔和）</option>
+          <option value="9">日落（偏暗）</option>
+          <option value="5">夜晚（很暗）</option>
+        </select>
+      </div>
+      <div class="meter" aria-hidden="true"><i id="expMeter"></i></div>
+      <div class="meter-scale" aria-hidden="true"><span>欠曝</span><span>正常</span><span>过曝</span></div>
+      <dl class="readout">
+        <dt>曝光偏差</dt><dd id="expDelta">0 档</dd>
+        <dt>景深</dt><dd id="expDof">中等</dd>
+        <dt>动态</dt><dd id="expMotion">凝固</dd>
+        <dt>噪点</dt><dd id="expNoise">低</dd>
+      </dl>
+      <div class="presets" role="group" aria-label="预设">
+        <button type="button" class="btn btn-small" data-preset="portrait">人像</button>
+        <button type="button" class="btn btn-small" data-preset="landscape">风光</button>
+        <button type="button" class="btn btn-small" data-preset="night">夜景手持</button>
+        <button type="button" class="btn btn-small" data-preset="motion">慢门</button>
+      </div>
+    </div>
+  </div>
+  <section class="prose">
+    <h2>怎么玩</h2>
+    <ul>
+      <li>先只动一个滑块，看画面和右侧读数怎么变，再试着同时动两个。</li>
+      <li>把曝光偏差调回 0 档：光圈开大一档，快门就得快一档，或者 ISO 降一档，三者可以互相换。</li>
+      <li>把光圈开到 f/1.4，看背景怎么变虚；再把快门放到 1/2 秒，看骑车的人怎么拖影。</li>
+      <li>切到「夜晚」，感受为什么夜景要么提高 ISO 变噪，要么用三脚架慢门。</li>
+    </ul>
+    <p>对应课时：<a href="{{p}}lessons/exposure/exposure-triangle.html">曝光三角</a>、<a href="{{p}}lessons/exposure/aperture.html">光圈</a>、<a href="{{p}}lessons/exposure/shutter-speed.html">快门</a>、<a href="{{p}}lessons/exposure/iso.html">ISO</a>。</p>
+  </section>
+</div>

@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>直方图：看懂亮度分布 | 光影课堂</title>
+<meta name="description" content="不看照片也能判断曝光">
+<meta name="color-scheme" content="light dark">
+<script>(function(){try{var t=localStorage.getItem('pl.theme');if(t==='dark'||t==='light')document.documentElement.setAttribute('data-theme',t);}catch(e){}})();</script>
+<link rel="icon" href="../../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../assets/css/style.css">
+
+</head>
+<body class="page-lesson" >
+<a class="skip-link" href="#main">跳到正文</a>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="../../index.html">
+      <svg class="brand-mark" viewBox="0 0 32 32" width="28" height="28" aria-hidden="true" focusable="false"><rect x="2" y="8" width="28" height="20" rx="4" fill="currentColor"/><circle cx="16" cy="18" r="6.5" fill="var(--bg)"/><rect x="11" y="4" width="10" height="5" rx="2" fill="currentColor"/></svg>
+      <span>光影课堂</span>
+    </a>
+    <button class="nav-toggle icon-btn" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="打开主菜单">
+      <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18" stroke="currentColor" stroke-width="2" stroke-linecap="round" fill="none"/></svg>
+    </button>
+    <nav id="site-nav" class="site-nav" aria-label="主导航"><ul><li><a href="../../index.html">首页</a></li><li><a href="../../courses.html" aria-current="page">课程体系</a></li><li><a href="../../tools/index.html">互动工具</a></li><li><a href="../../gear/index.html">器材选型</a></li><li><a href="../../progress.html">我的进度</a></li></ul></nav>
+    <div class="header-actions">
+      <button class="icon-btn" type="button" data-open-search aria-label="站内搜索">
+        <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="11" cy="11" r="6.5" stroke="currentColor" stroke-width="2" fill="none"/><path d="M16 16l5 5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      </button>
+      <button class="icon-btn" type="button" data-toggle-theme aria-label="切换深色或浅色外观">
+        <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z" stroke="currentColor" stroke-width="2" fill="none" stroke-linejoin="round"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main"><div class="wrap lesson-layout">
+  <nav class="breadcrumb" aria-label="面包屑"><a href="../../index.html">首页</a><span aria-hidden="true">/</span><a href="../../stages/exposure.html">曝光</a><span aria-hidden="true">/</span><span aria-current="page">第 7 课</span></nav>
+  <article class="lesson" data-lesson="histogram" data-stage="exposure">
+    <header class="lesson-head">
+      <p class="eyebrow">阶段 2 · 曝光 · 第 7 课</p>
+      <h1>直方图：看懂亮度分布</h1>
+      <p class="lead">不看照片也能判断曝光</p>
+      <p class="lesson-meta"><span class="badge" data-lesson-state>未学完</span><span>约 8 分钟</span></p>
+    </header>
+    <figure class="lesson-figure"><img src="../../assets/img/lessons/histogram.svg" alt="直方图示意图，横轴是亮度从黑到白，纵轴是像素数量，柱形集中在中间偏右" width="1200" height="750" loading="lazy" decoding="async"><figcaption>示意图：光影课堂自绘</figcaption></figure>
+    <div class="lesson-body"><h2 class="sr-only">正文</h2><p>直方图（Histogram）是照片的亮度分布图，横轴从左到右代表从黑到白，纵轴代表这个亮度上有多少像素。它把一张照片压缩成一张「地图」，让你一眼看出画面的暗部、中间调和亮部各占多少。</p>
+<h3>怎么读这张图</h3>
+<p>横轴最左边是纯黑，最右边是纯白。柱子集中在左边，说明画面整体偏暗；集中在右边，说明偏亮；集中在中间，就是所谓中间调丰富。纵轴的高度反映数量，所以一张照片里如果有大量一样的暗部，那里就会出现一根高柱。</p>
+<p>它比直接看照片更可靠，因为屏幕亮度、环境光、你自己的眼睛都会骗你，而直方图是纯粹的数据。很多相机在回放时按某个键就能调出直方图，相机背面的实时直方图则让你在按下快门之前就看到结果。</p>
+<h3>关键看两端有没有堵住</h3>
+<p>判断曝光最要紧的不是中间堆在哪里，而是两端有没有「撞墙」。右端柱子顶到边缘甚至溢出，说明有像素已经是纯白，高光细节丢了，这叫高光溢出，这部分没法在后期救回来。左端同理，柱子压到最左边就是暗部死黑。</p>
+<p>所以标准做法是让直方图尽量铺开在中间，两端都留一点余地。整体偏左就加曝光补偿，偏右就减，右端碰到边就一定要减，这一点和 <a href="../../lessons/exposure/exposure-compensation.html">曝光补偿</a> 是配套的。</p>
+<figure class="diagram"><svg viewBox="0 0 600 260" role="img" aria-label="直方图读法示意图：正常曝光的柱形集中在中间且两端都有余地，欠曝偏在左侧，过曝偏在右侧并顶到边缘">
+  <g font-family="sans-serif" text-anchor="middle" fill="currentColor">
+    <text x="100" y="30" font-size="16">欠曝</text>
+    <text x="300" y="30" font-size="16">正常</text>
+    <text x="500" y="30" font-size="16">过曝</text>
+    <text x="300" y="248" font-size="14">黑 ← 亮度 → 白</text>
+  </g>
+  <g fill="none" stroke="currentColor" stroke-width="2">
+    <path d="M40 220 L40 50 M40 220 L160 220"/>
+    <path d="M240 220 L240 50 M240 220 L360 220"/>
+    <path d="M440 220 L440 50 M440 220 L560 220"/>
+  </g>
+  <g fill="#b45309">
+    <rect x="44" y="60" width="12" height="160"/>
+    <rect x="58" y="110" width="12" height="110"/>
+    <rect x="72" y="160" width="12" height="60"/>
+    <rect x="248" y="120" width="12" height="100"/>
+    <rect x="262" y="60" width="12" height="160"/>
+    <rect x="276" y="80" width="12" height="140"/>
+    <rect x="290" y="140" width="12" height="80"/>
+    <rect x="304" y="170" width="12" height="50"/>
+    <rect x="448" y="180" width="12" height="40"/>
+    <rect x="462" y="150" width="12" height="70"/>
+    <rect x="476" y="120" width="12" height="100"/>
+    <rect x="490" y="80" width="12" height="140"/>
+    <rect x="504" y="40" width="12" height="180"/>
+    <rect x="518" y="40" width="12" height="180"/>
+  </g>
+</svg></figure>
+<h3>它的局限</h3>
+<p>直方图只说亮度，不说颜色和内容。一张灰扑扑但分布漂亮的照片可能很难看，一张对比强烈但右端有一点点溢出的照片可能很好看。彩色通道直方图还能分别看红、绿、蓝的溢出情况，某个颜色通道在某一端顶住，说明那个颜色的细节已经丢失。</p>
+<p>另外，亮部轻微溢出并不一定是坏事。刻意拍剪影、拍高调风格时，高光溢出是想要的效果。所以直方图是诊断工具，不是评分表。</p>
+<blockquote><p>经验法则：整体偏暗就加补偿，右侧顶死就减补偿，两端都留一点余地最好。</p></blockquote>
+<h3>和别的工具配合</h3>
+<p>直方图说亮度分布，<a href="../../lessons/exposure/dynamic-range.html">动态范围</a> 说的是这台相机一次能装下多大的亮度差，<a href="../../lessons/exposure/metering.html">测光</a> 决定相机一开始给你什么参数。三件事连起来才是完整的曝光判断：测光给起点，补偿做微调，直方图验结果。想动手练，可以在 <a href="../../tools/exposure.html">曝光三角模拟器</a> 里把曝光偏差调成非零，看看画面和直方图分别怎么变。</p></div>
+    <section class="keypoints" aria-labelledby="kp-title">
+      <h2 id="kp-title">要点小结</h2>
+      <ul><li>直方图是亮度分布图，左边黑、右边白，柱高表示该亮度的像素数量。</li><li>最重要的是看两端有没有堵住：右端溢出是高光死白，左端压死是暗部死黑。</li><li>整体偏暗就加曝光补偿，右侧顶死就必须减。</li><li>直方图不看颜色也不看内容，彩色通道可分别查看颜色溢出。</li><li>它是诊断工具，刻意的高调或剪影里高光溢出反而是想要的。</li></ul>
+    </section>
+    <section class="exercise" aria-labelledby="ex-title">
+      <h2 id="ex-title">练习</h2>
+      <p>拍完一张照片后在回放界面里调出直方图，很多相机按 INFO 键或按方向键就能看到。然后用加一档和减一档曝光补偿各再拍一张，对比三张直方图整体位置的变化。再故意对着一扇窗户或一片天空拍一张，让高光溢出，观察右端堆积的样子。看完记得把有用的曝光参数记在本子上。</p>
+<ul><li>三张的直方图整体位置有什么变化？</li><li>哪一张的右端顶到了边缘？</li><li>你觉得这三张里哪张的光影最舒服，理由是什么？</li></ul>
+      <label class="check"><input type="checkbox" data-homework="histogram"><span>我完成了这个练习</span></label>
+    </section>
+    <section class="quiz" aria-labelledby="qz-title">
+      <h2 id="qz-title">测验</h2>
+      <div data-quiz-root></div>
+    </section>
+    <footer class="lesson-foot">
+      <button type="button" class="btn btn-primary" data-complete="histogram" aria-pressed="false">标记为已学完</button>
+      <nav class="pager" aria-label="课时导航"><a class="pager-prev" href="../../lessons/exposure/exposure-compensation.html"><span>上一课</span><strong>曝光补偿：让相机听你的</strong></a><a class="pager-next" href="../../lessons/exposure/dynamic-range.html"><span>下一课</span><strong>动态范围：高光与阴影</strong></a></nav>
+    </footer>
+    <details class="stage-nav">
+      <summary>本阶段全部课时</summary>
+      <ol><li><a href="../../lessons/exposure/exposure-triangle.html">曝光三角：光圈、快门、ISO</a></li><li><a href="../../lessons/exposure/aperture.html">光圈：进光量与景深</a></li><li><a href="../../lessons/exposure/shutter-speed.html">快门：时间与动态</a></li><li><a href="../../lessons/exposure/iso.html">ISO：感光度与噪点</a></li><li><a href="../../lessons/exposure/metering.html">测光：相机怎么判断亮度</a></li><li><a href="../../lessons/exposure/exposure-compensation.html">曝光补偿：让相机听你的</a></li><li class="is-current"><a href="../../lessons/exposure/histogram.html" aria-current="page">直方图：看懂亮度分布</a></li><li><a href="../../lessons/exposure/dynamic-range.html">动态范围：高光与阴影</a></li><li><a href="../../lessons/exposure/exposure-practice.html">曝光实战：不同场景的曝光方案</a></li></ol>
+    </details>
+  </article>
+</div>
+<script type="application/json" id="quiz-data">[{"q":"直方图的右端顶到边缘甚至超出画面，说明什么？","options":["画面偏暗，需要加曝光","有像素已是纯白，高光细节丢失","照片色彩饱和度太低","快门速度太慢"],"answer":1,"explain":"直方图右端是纯白端，柱子顶到边缘说明大量像素已到最大值，细节被压成纯白，后期无法恢复。"},{"q":"一张照片的直方图整体集中在左侧，比较合理的调整是什么？","options":["减曝光补偿让画面暗一些","换更大的光圈","加曝光补偿让画面亮一些","提高 ISO"],"answer":2,"explain":"柱子集中在左侧说明画面偏暗、缺少亮部，加曝光补偿把整张提亮，让分布往中间靠。"},{"q":"关于直方图，下面哪种说法更准确？","options":["柱形越集中在中间，照片就一定越好看","彩色直方图能直接看出照片的主题","直方图右端有少量溢出通常说明照片废了","直方图只反映亮度分布，不反映颜色和画面内容"],"answer":3,"explain":"直方图是纯数据工具，它看不见颜色和构图；少量高光溢出在剪影、高调这类风格里甚至是有意为之。"},{"q":"拍摄前想避免高光溢出，最直接的做法是什么？","options":["拍之前就降低曝光补偿并回看直方图","拍完再在软件里把高光拉回来","把白平衡调冷一点","把画面裁得更紧"],"answer":0,"explain":"溢出的高光不可逆，只能在拍之前就压低曝光来避免，所以养成回放看直方图的习惯最可靠。"}]</script>
+</main>
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <p><strong>光影课堂</strong> · 从零基础到专业级的摄影学习站</p>
+    <ul class="footer-links">
+      <li><a href="../../about.html">学习指南</a></li>
+      <li><a href="../../credits.html">图片来源与许可</a></li>
+      <li><a href="../../progress.html">我的进度</a></li>
+    </ul>
+    <p class="footer-note">学习进度只保存在这台设备的浏览器里。换设备或清理浏览器数据前，请到「我的进度」导出备份。</p>
+    <p class="footer-note">© 2026 光影课堂</p>
+  </div>
+</footer>
+
+<dialog class="search-dialog" id="search-dialog" aria-label="站内搜索">
+  <form class="search-head" method="dialog">
+    <label class="sr-only" for="search-input">搜索站内内容</label>
+    <input id="search-input" type="search" placeholder="搜索课时、器材、工具…" autocomplete="off">
+    <button class="icon-btn" type="submit" aria-label="关闭搜索">
+      <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2" stroke-linecap="round" fill="none"/></svg>
+    </button>
+  </form>
+  <ul class="search-results" id="search-results"></ul>
+  <p class="search-hint" id="search-hint">输入关键词，例如「光圈」「三分法」「微单」。</p>
+</dialog>
+<script src="../../assets/js/progress.js"></script>
+<script src="../../assets/js/quiz.js"></script>
+<script src="../../assets/js/app.js"></script>
+<script src="../../assets/js/search.js"></script>
+</body>
+</html>

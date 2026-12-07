@@ -1,0 +1,485 @@
+{
+  "title": "光影课堂",
+  "tagline": "从零基础到专业级的摄影学习站",
+  "description": "面向零基础学习者的中文摄影学习网站：按阶段系统学完曝光、对焦、构图、用光、题材实践、后期与专业进阶，配交互练习与器材选型指南。",
+  "stages": [
+    {
+      "id": "basics",
+      "title": "认识摄影与器材基础",
+      "summary": "先搞清楚相机在做什么，再决定买什么。",
+      "description": "这一阶段不追求拍得多好，只求把相机的基本逻辑搞明白：光怎么变成照片、相机有哪些种类、按键和菜单怎么用、该存什么格式。读完你就能拿起任何一台相机或手机，稳稳地拍出第一张好照片。",
+      "lessons": [
+        {
+          "id": "what-is-photography",
+          "title": "摄影是什么：光、时间与一张照片",
+          "summary": "一句话看懂摄影在做什么"
+        },
+        {
+          "id": "how-camera-works",
+          "title": "相机怎么成像：小孔、镜头与感光元件",
+          "summary": "从针孔相机到数码感光元件"
+        },
+        {
+          "id": "phone-vs-camera",
+          "title": "手机和相机差在哪",
+          "summary": "传感器、镜头与算力各自的强项"
+        },
+        {
+          "id": "camera-types",
+          "title": "相机有哪些种类",
+          "summary": "卡片、微单、单反、中画幅、胶片各自适合谁"
+        },
+        {
+          "id": "camera-controls",
+          "title": "机身按键与菜单",
+          "summary": "拿到一台相机先认清什么"
+        },
+        {
+          "id": "exposure-modes",
+          "title": "拍摄模式：自动、P、A、S、M",
+          "summary": "什么时候用什么档"
+        },
+        {
+          "id": "file-formats",
+          "title": "照片格式：JPEG、RAW、HEIF",
+          "summary": "存哪种格式，为什么"
+        },
+        {
+          "id": "resolution-aspect",
+          "title": "像素、画幅与长宽比",
+          "summary": "多少像素够用，3:2、4:3、16:9 怎么选"
+        },
+        {
+          "id": "first-shoot",
+          "title": "出门前的检查清单",
+          "summary": "用第一张好照片把流程走通"
+        }
+      ]
+    },
+    {
+      "id": "exposure",
+      "title": "曝光",
+      "summary": "控制照片的明暗，是一切的基础。",
+      "description": "曝光是摄影的第一道门槛。这一阶段把光圈、快门、ISO 三个旋钮彻底讲清，再教你测光、曝光补偿和直方图。学完你就能在任何光线下，主动决定照片是亮是暗、背景是虚是实、动作是凝固还是拖影。",
+      "lessons": [
+        {
+          "id": "exposure-triangle",
+          "title": "曝光三角：光圈、快门、ISO",
+          "summary": "三个旋钮如何互相换"
+        },
+        {
+          "id": "aperture",
+          "title": "光圈：进光量与景深",
+          "summary": "f 值怎么读，大光圈意味着什么"
+        },
+        {
+          "id": "shutter-speed",
+          "title": "快门：时间与动态",
+          "summary": "凝固还是拖影"
+        },
+        {
+          "id": "iso",
+          "title": "ISO：感光度与噪点",
+          "summary": "什么时候该提高 ISO"
+        },
+        {
+          "id": "metering",
+          "title": "测光：相机怎么判断亮度",
+          "summary": "评价、中央重点、点测光"
+        },
+        {
+          "id": "exposure-compensation",
+          "title": "曝光补偿：让相机听你的",
+          "summary": "白加黑减是怎么回事"
+        },
+        {
+          "id": "histogram",
+          "title": "直方图：看懂亮度分布",
+          "summary": "不看照片也能判断曝光"
+        },
+        {
+          "id": "dynamic-range",
+          "title": "动态范围：高光与阴影",
+          "summary": "相机拍不下的亮度怎么办"
+        },
+        {
+          "id": "exposure-practice",
+          "title": "曝光实战：不同场景的曝光方案",
+          "summary": "晴天、阴天、夜景各怎么设"
+        }
+      ]
+    },
+    {
+      "id": "focus",
+      "title": "对焦与景深",
+      "summary": "让该清楚的地方清楚。",
+      "description": "照片糊了，多半是对焦和景深没处理好。这一阶段讲自动对焦的原理与设置、手动对焦的用法，以及景深、虚化和超焦距。读完你能准确地把焦点放在想要的位置，并控制背景的虚实。",
+      "lessons": [
+        {
+          "id": "autofocus-basics",
+          "title": "自动对焦是怎么工作的",
+          "summary": "相位、对比度与混合对焦"
+        },
+        {
+          "id": "focus-modes",
+          "title": "对焦模式：单次、连续、自动",
+          "summary": "拍静止和运动选哪个"
+        },
+        {
+          "id": "focus-area",
+          "title": "对焦区域：单点、区域、追踪",
+          "summary": "对焦点该放哪"
+        },
+        {
+          "id": "manual-focus",
+          "title": "手动对焦与峰值对焦",
+          "summary": "什么时候手动更可靠"
+        },
+        {
+          "id": "depth-of-field",
+          "title": "景深：什么决定虚化",
+          "summary": "四个因素一次讲清"
+        },
+        {
+          "id": "bokeh",
+          "title": "虚化与焦外",
+          "summary": "好看的光斑是怎么来的"
+        },
+        {
+          "id": "hyperfocal",
+          "title": "超焦距：风光怎么做到全清晰",
+          "summary": "对焦到哪最划算"
+        },
+        {
+          "id": "focus-practice",
+          "title": "对焦实战：人像、运动、微距",
+          "summary": "三类场景的对焦设置"
+        }
+      ]
+    },
+    {
+      "id": "composition",
+      "title": "构图与拍摄角度",
+      "summary": "同样的场景，换个站位就是另一张照片。",
+      "description": "构图不是套公式，而是决定观众先看哪里。这一阶段从取景、三分法、线条、透视讲到机位高低、景别、焦段和色彩，最后用同一场景的多种拍法把所学串起来。",
+      "lessons": [
+        {
+          "id": "framing-basics",
+          "title": "取景：画面里放什么",
+          "summary": "做减法的第一步"
+        },
+        {
+          "id": "rule-of-thirds",
+          "title": "三分法与黄金分割",
+          "summary": "最常用的构图基准"
+        },
+        {
+          "id": "lines-shapes",
+          "title": "线条与形状：引导视线",
+          "summary": "让观众按你的路线看"
+        },
+        {
+          "id": "perspective",
+          "title": "透视：距离与空间感",
+          "summary": "走近一步和退后十步的区别"
+        },
+        {
+          "id": "camera-height",
+          "title": "机位高低：平视、俯拍、仰拍",
+          "summary": "换个高度就是另一种情绪"
+        },
+        {
+          "id": "shot-sizes",
+          "title": "景别：远景到特写",
+          "summary": "决定观众和主体的距离"
+        },
+        {
+          "id": "focal-length-framing",
+          "title": "焦段与取景",
+          "summary": "广角、标准、长焦的画面性格"
+        },
+        {
+          "id": "color-composition",
+          "title": "色彩搭配",
+          "summary": "主色、对比与和谐"
+        },
+        {
+          "id": "balance-space",
+          "title": "平衡与留白",
+          "summary": "让画面呼吸"
+        },
+        {
+          "id": "composition-practice",
+          "title": "构图实战：同一场景的多种拍法",
+          "summary": "走位练习"
+        }
+      ]
+    },
+    {
+      "id": "light",
+      "title": "光线与用光",
+      "summary": "摄影是用光的艺术，这句话从这里开始兑现。",
+      "description": "光线决定照片的质感和情绪。这一阶段讲光的性质、自然光的一天、黄金时刻、硬光柔光、逆光、窗光，再到反光板、闪光灯和人造光。学完你在家里、街上、影棚里都能主动找到并改造光线。",
+      "lessons": [
+        {
+          "id": "light-basics",
+          "title": "光的基本性质",
+          "summary": "方向、强度、颜色"
+        },
+        {
+          "id": "natural-light",
+          "title": "自然光：一天中的光线变化",
+          "summary": "什么时候拍什么"
+        },
+        {
+          "id": "golden-blue-hour",
+          "title": "黄金时刻与蓝调时刻",
+          "summary": "摄影师最爱的两段光"
+        },
+        {
+          "id": "hard-soft-light",
+          "title": "硬光与柔光",
+          "summary": "阴影边缘告诉你的事"
+        },
+        {
+          "id": "backlight-silhouette",
+          "title": "逆光与剪影",
+          "summary": "对着光拍也能拍好"
+        },
+        {
+          "id": "window-light",
+          "title": "窗光：家里就能练的用光",
+          "summary": "一扇窗加一块反光板"
+        },
+        {
+          "id": "reflectors-diffusers",
+          "title": "反光板与柔光板",
+          "summary": "花小钱改变光线"
+        },
+        {
+          "id": "flash-basics",
+          "title": "闪光灯入门",
+          "summary": "内置闪光与外置闪光"
+        },
+        {
+          "id": "artificial-light",
+          "title": "人造光：台灯、LED 与影棚灯",
+          "summary": "连续光与闪光"
+        }
+      ]
+    },
+    {
+      "id": "genres",
+      "title": "题材实践",
+      "summary": "把前面学的全部用起来。",
+      "description": "这一阶段按题材逐一实战：人像、风光、街拍、静物美食、夜景、星空、微距、运动、建筑和旅行。每个题材都有自己的光线特点、参数习惯和坑，练完你会知道自己最想深入哪个方向。",
+      "lessons": [
+        {
+          "id": "portrait",
+          "title": "人像",
+          "summary": "沟通、姿态与眼神"
+        },
+        {
+          "id": "landscape",
+          "title": "风光",
+          "summary": "天气、时机与耐心"
+        },
+        {
+          "id": "street",
+          "title": "街拍",
+          "summary": "观察、预判与边界"
+        },
+        {
+          "id": "still-life-food",
+          "title": "静物与美食",
+          "summary": "摆盘与布光"
+        },
+        {
+          "id": "night-city",
+          "title": "夜景与城市",
+          "summary": "慢门、高光与稳定"
+        },
+        {
+          "id": "astrophotography",
+          "title": "星空",
+          "summary": "参数、对焦与堆栈"
+        },
+        {
+          "id": "macro",
+          "title": "微距",
+          "summary": "放大倍率与景深控制"
+        },
+        {
+          "id": "sports-action",
+          "title": "运动",
+          "summary": "高速快门与追焦"
+        },
+        {
+          "id": "architecture",
+          "title": "建筑",
+          "summary": "横平竖直与透视校正"
+        },
+        {
+          "id": "travel",
+          "title": "旅行摄影",
+          "summary": "行程、器材与故事"
+        }
+      ]
+    },
+    {
+      "id": "post",
+      "title": "后期",
+      "summary": "后期不是造假，是把现场看到的东西找回来。",
+      "description": "这一阶段讲一套完整的后期流程：RAW 处理、色调曲线、白平衡、裁切、局部调整、锐化降噪、色彩管理和简单修图。目标是让你修图有章法、不走极端，并且能稳定地输出一致的风格。",
+      "lessons": [
+        {
+          "id": "post-workflow",
+          "title": "后期流程：从导入到导出",
+          "summary": "有条理地修一张照片"
+        },
+        {
+          "id": "raw-processing",
+          "title": "RAW 处理",
+          "summary": "曝光、白平衡与对比的先后顺序"
+        },
+        {
+          "id": "tone-curve",
+          "title": "色调曲线与对比度",
+          "summary": "一条曲线调出层次"
+        },
+        {
+          "id": "color-white-balance",
+          "title": "白平衡与色彩校正",
+          "summary": "让颜色回到真实"
+        },
+        {
+          "id": "crop-straighten",
+          "title": "裁切与校正",
+          "summary": "二次构图与横平竖直"
+        },
+        {
+          "id": "local-adjustments",
+          "title": "局部调整：蒙版与画笔",
+          "summary": "只改你想改的地方"
+        },
+        {
+          "id": "sharpening-noise",
+          "title": "锐化与降噪",
+          "summary": "什么时候该做，做多少"
+        },
+        {
+          "id": "color-management",
+          "title": "色彩管理与导出",
+          "summary": "sRGB、Adobe RGB 与导出设置"
+        },
+        {
+          "id": "retouching",
+          "title": "简单修图",
+          "summary": "去杂物与皮肤处理"
+        }
+      ]
+    },
+    {
+      "id": "pro",
+      "title": "专业进阶与方向选修",
+      "summary": "从会拍，到拍出专业水准。",
+      "description": "最后一阶段面向想往专业方向走的人：影棚布光、商业拍摄流程、视频拍摄与调色、打印输出、作品集和个人风格。每课相对独立，可以按自己的方向选读。",
+      "lessons": [
+        {
+          "id": "studio-lighting",
+          "title": "影棚布光",
+          "summary": "单灯、多灯与光比"
+        },
+        {
+          "id": "commercial-workflow",
+          "title": "商业拍摄流程",
+          "summary": "需求、报价与交付"
+        },
+        {
+          "id": "video-basics",
+          "title": "视频拍摄基础",
+          "summary": "帧率、快门与运镜"
+        },
+        {
+          "id": "video-audio-light",
+          "title": "视频的声音与灯光",
+          "summary": "收音与布光要点"
+        },
+        {
+          "id": "color-grading",
+          "title": "视频调色入门",
+          "summary": "调色与调光的区别"
+        },
+        {
+          "id": "printing",
+          "title": "打印与输出",
+          "summary": "尺寸、分辨率与纸张"
+        },
+        {
+          "id": "portfolio",
+          "title": "作品集",
+          "summary": "选片、排版与叙事"
+        },
+        {
+          "id": "personal-style",
+          "title": "个人风格",
+          "summary": "如何形成自己的视觉语言"
+        },
+        {
+          "id": "keep-learning",
+          "title": "持续进步",
+          "summary": "练习计划、复盘与社区"
+        }
+      ]
+    }
+  ],
+  "gear": [
+    {
+      "id": "gear-overview",
+      "title": "器材选型总览",
+      "summary": "先想清楚拍什么、怎么拍，再决定花钱。"
+    },
+    {
+      "id": "gear-cameras",
+      "title": "相机品类全览",
+      "summary": "手机、卡片、微单、单反、中画幅、胶片、运动相机、无人机"
+    },
+    {
+      "id": "gear-lenses",
+      "title": "镜头怎么选",
+      "summary": "焦段、卡口、定焦与变焦、光圈"
+    },
+    {
+      "id": "gear-accessories",
+      "title": "常用配件",
+      "summary": "三脚架、滤镜、闪光灯、稳定器、存储卡、摄影包"
+    },
+    {
+      "id": "gear-video",
+      "title": "视频机与视频配件",
+      "summary": "视频机、麦克风、监视器与稳定器"
+    },
+    {
+      "id": "gear-budget",
+      "title": "预算方案与决策表",
+      "summary": "0、3 千、8 千、1.5 万、3 万以上怎么配"
+    }
+  ],
+  "tools": [
+    {
+      "id": "exposure",
+      "title": "曝光三角模拟器",
+      "summary": "拖动光圈、快门、ISO，看画面怎么变"
+    },
+    {
+      "id": "focal",
+      "title": "焦段与透视模拟器",
+      "summary": "换焦段、走近走远，看取景和透视怎么变"
+    },
+    {
+      "id": "framing",
+      "title": "取景构图练习",
+      "summary": "在照片上拖出取景框，练习三分法与留白"
+    }
+  ]
+}

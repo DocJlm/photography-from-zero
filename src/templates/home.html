@@ -1,0 +1,41 @@
+<section class="hero">
+  <div class="wrap hero-inner">
+    <div class="hero-text">
+      <p class="eyebrow">零基础 · {{stageCount}} 个阶段 · {{lessonCount}} 课时</p>
+      <h1>从零开始，把摄影学明白</h1>
+      <p class="lead">不用先买相机，也不用背术语。按阶段一步步学完曝光、对焦、构图、用光、题材、后期和专业进阶，每课都有练习和测验，学完能真正拍出好照片。</p>
+      <p class="cta">
+        <a class="btn btn-primary" href="{{p}}lessons/basics/what-is-photography.html">从第一课开始</a>
+        <a class="btn" href="{{p}}courses.html">看完整课程体系</a>
+      </p>
+      <p class="hero-note">进度自动保存在本机浏览器，随时接着学。</p>
+    </div>
+    {{hero}}
+  </div>
+</section>
+
+<section class="wrap section">
+  <h2>学习路径</h2>
+  <p class="section-lead">八个阶段按顺序学，每个阶段学完都能独立拍出一类照片。不排周，不赶进度，按自己的节奏来。</p>
+  <div class="card-grid">{{stageCards}}</div>
+</section>
+
+<section class="wrap section">
+  <h2>动手练的互动工具</h2>
+  <p class="section-lead">看不懂参数？直接拖一拖，看画面怎么变。</p>
+  <div class="card-grid three">{{toolCards}}</div>
+</section>
+
+<section class="wrap section">
+  <h2>器材选型</h2>
+  <p class="section-lead">从手机到专业机身，从零预算到三万以上，先想清楚再花钱。</p>
+  <div class="card-grid three">{{gearCards}}</div>
+</section>
+
+<section class="wrap section">
+  <div class="panel">
+    <h2>我的进度</h2>
+    <div data-progress-summary><p class="muted">正在读取本机进度…</p></div>
+    <p><a class="btn" href="{{p}}progress.html">查看详情、导出备份</a></p>
+  </div>
+</section>

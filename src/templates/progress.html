@@ -1,0 +1,29 @@
+<div class="wrap">
+  <header class="page-head">
+    <h1>我的进度</h1>
+    <p class="lead">进度只保存在这台设备的浏览器里，不会上传到任何服务器。换设备或清理浏览器数据前，请先导出备份。</p>
+  </header>
+  <section class="panel" aria-labelledby="ov-title">
+    <h2 id="ov-title">总览</h2>
+    <div class="stat-row" data-progress-stats></div>
+    <div data-progress-stages></div>
+  </section>
+  <section class="panel" aria-labelledby="bk-title">
+    <h2 id="bk-title">备份与恢复</h2>
+    <div class="toolbar">
+      <button type="button" class="btn btn-primary" data-export>导出进度</button>
+      <label class="btn" for="importFile">导入进度<input type="file" id="importFile" accept="application/json,.json" data-import-file hidden></label>
+      <button type="button" class="btn" data-reset>清空进度</button>
+    </div>
+    <p class="msg" data-progress-msg role="status"></p>
+  </section>
+  <section class="panel" aria-labelledby="hw-title">
+    <h2 id="hw-title">作业清单</h2>
+    <p class="muted">勾选表示你已经拍过并复盘过这个练习。</p>
+    <div data-homework-list></div>
+  </section>
+  <section class="panel" aria-labelledby="qz-title">
+    <h2 id="qz-title">测验成绩</h2>
+    <div data-quiz-list></div>
+  </section>
+</div>

@@ -1,0 +1,11 @@
+<div class="wrap">
+  <nav class="breadcrumb" aria-label="面包屑"><a href="{{p}}index.html">首页</a><span aria-hidden="true">/</span><a href="{{p}}courses.html">课程体系</a><span aria-hidden="true">/</span><span aria-current="page">{{stageTitle}}</span></nav>
+  <header class="page-head">
+    <p class="eyebrow">阶段 {{stageNumber}} / {{stageCount}}</p>
+    <h1>{{stageTitle}}</h1>
+    <p class="lead">{{stageDesc}}</p>
+    {{progress}}
+  </header>
+  <ol class="lesson-list">{{lessonItems}}</ol>
+  <nav class="pager" aria-label="阶段导航">{{prev}}{{next}}</nav>
+</div>

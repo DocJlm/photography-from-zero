@@ -1,0 +1,54 @@
+[
+  {
+    "use": "framing-1",
+    "file": "exercises/framing-1.jpg",
+    "title": "Lone tree field",
+    "author": "佚名",
+    "source": "https://www.rawpixel.com/image/6030632/photo-image-background-wallpaper-design",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "provider": "Openverse / rawpixel",
+    "width": 1024,
+    "height": 683,
+    "retrieved": "2026-12-07"
+  },
+  {
+    "use": "framing-2",
+    "file": "exercises/framing-2.jpg",
+    "title": "Male silhouette Sydney sunset (Unsplash)",
+    "author": "Igor Kasalovic ikasalovic",
+    "source": "https://commons.wikimedia.org/wiki/File:Male_silhouette_Sydney_sunset_(Unsplash).jpg",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "provider": "Wikimedia Commons",
+    "width": 1200,
+    "height": 675,
+    "retrieved": "2026-12-07"
+  },
+  {
+    "use": "framing-3",
+    "file": "exercises/framing-3.jpg",
+    "title": "Van on the lakeside (Unsplash)",
+    "author": "Livin4wheel livin4wheel",
+    "source": "https://commons.wikimedia.org/wiki/File:Van_on_the_lakeside_(Unsplash).jpg",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "provider": "Wikimedia Commons",
+    "width": 1200,
+    "height": 741,
+    "retrieved": "2026-12-07"
+  },
+  {
+    "use": "hero",
+    "file": "hero.jpg",
+    "title": "Photographer Taking Photo on City Street",
+    "author": "Image Catalog",
+    "source": "https://www.flickr.com/photos/132795455@N08/18236767903",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "provider": "Openverse / flickr",
+    "width": 1024,
+    "height": 683,
+    "retrieved": "2026-12-07"
+  }
+]
